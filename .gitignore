@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.csv
+*.xlsx
+.streamlit/
+.DS_Store

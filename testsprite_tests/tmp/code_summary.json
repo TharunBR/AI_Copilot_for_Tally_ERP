@@ -1,0 +1,77 @@
+{
+  "tech_stack": [
+    "Python",
+    "Streamlit",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "Prophet (Facebook)",
+    "Plotly",
+    "Matplotlib",
+    "Seaborn"
+  ],
+  "features": [
+    {
+      "name": "Sales Forecasting Module",
+      "description": "Time-series forecasting using Facebook Prophet to predict future sales with configurable periods (3, 6, or 12 months). Displays historical trends, forecast predictions with confidence intervals, and monthly breakdowns.",
+      "files": [
+        "app.py",
+        "models/sales_forecaster.py"
+      ]
+    },
+    {
+      "name": "Customer Segmentation Module",
+      "description": "K-Means clustering-based customer segmentation using RFM (Recency, Frequency, Monetary) analysis. Segments customers into Champions, Loyal Customers, At Risk, and Lost categories with AI-powered insights and discount recommendations.",
+      "files": [
+        "app.py",
+        "models/customer_segmentation.py"
+      ]
+    },
+    {
+      "name": "Credit Risk Scoring Module",
+      "description": "Dynamic credit risk assessment system that evaluates customer payment behavior, calculates risk scores (0-100), categorizes customers into risk levels, and recommends credit terms and monitoring frequency.",
+      "files": [
+        "app.py",
+        "models/credit_risk_scorer.py"
+      ]
+    },
+    {
+      "name": "Smart Dashboard",
+      "description": "Comprehensive business intelligence dashboard displaying KPIs, sales trends, customer segments, and credit risk overview with real-time visualizations.",
+      "files": [
+        "app.py"
+      ]
+    },
+    {
+      "name": "Data Loading System",
+      "description": "Flexible data loading system that supports both sample data generation and custom CSV/Excel file uploads for sales, customer, and payment data.",
+      "files": [
+        "app.py",
+        "data/data_loader.py",
+        "data/data_generator.py"
+      ]
+    },
+    {
+      "name": "Interactive Visualizations",
+      "description": "Rich interactive charts and graphs using Plotly including line charts, scatter plots, pie charts, bar charts with range selectors and confidence intervals.",
+      "files": [
+        "app.py"
+      ]
+    },
+    {
+      "name": "AI Insights Generator",
+      "description": "AI-powered recommendation engine that generates actionable insights and strategies for each customer segment including loyalty programs, win-back campaigns, and engagement tactics.",
+      "files": [
+        "models/customer_segmentation.py"
+      ]
+    },
+    {
+      "name": "Vendor Management",
+      "description": "Detailed vendor listing with purchase metrics, discount recommendations, and engagement tracking for each customer segment.",
+      "files": [
+        "app.py",
+        "models/customer_segmentation.py"
+      ]
+    }
+  ]
+}
